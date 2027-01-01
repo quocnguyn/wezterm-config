@@ -14,7 +14,7 @@ require('events.tab-title').setup({
 })
 require('events.new-tab-button').setup()
 require('events.gui-startup').setup()
-require('events.emacs-font').setup({ emacs_size = 11, normal_size = 14 })
+require('events.emacs-font').setup({ emacs_size = 10, normal_size = 14 })
 
 return Config:init()
    :append(require('config.appearance'))
